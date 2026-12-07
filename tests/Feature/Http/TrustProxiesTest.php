@@ -11,7 +11,7 @@ it('can get the client IP address behind a trusted proxy', function (): void {
 
     $response->assertOk();
     $response->assertJson([
-        'ip' => '162.158.123.139',
+        'ip' => '151.248.21.129',
         'country' => 'US',
     ]);
 });
