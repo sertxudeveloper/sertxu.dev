@@ -60,3 +60,7 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    ignore:
+      - dependency-name: "serversideup/php"
+        versions:
+          - ">= 8.6"
