@@ -17,11 +17,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->trustProxies(
-            at: '*',
-            headers: Request::HEADER_X_FORWARDED_PROTO,
-        );
-
+        $middleware->trustProxies(at: '*');
         $middleware->preventRequestForgery(except: [
             '/contact',
         ]);
