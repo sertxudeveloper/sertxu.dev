@@ -7,12 +7,12 @@ it('can get the client IP address behind a trusted proxy', function (): void {
         'X-Real-Ip' => '162.158.123.139',
         'X-Forwarded-For' => '151.248.21.129, 162.158.123.139',
         'CF-IPCountry' => 'US',
-        'CF-Connecting-IP' => '151.248.21.129'
+        'CF-Connecting-IP' => '151.248.21.129',
     ]);
 
     $response->assertOk();
     $response->assertJson([
-        'ip' => '151.248.21.129',
+        'cloudflare_ip' => '151.248.21.129',
         'country' => 'US',
     ]);
 });
