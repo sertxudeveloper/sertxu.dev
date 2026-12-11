@@ -8,7 +8,7 @@
     "devDependencies": {
         "@alpinejs/intersect": "^3.17.6",
         "@tailwindcss/vite": "^4.3.5",
-        "axios": "^1.21.1",
+        "axios": "^1.22.0",
         "laravel-vite-plugin": "^3.2",
         "tailwindcss": "^4.0.6",
         "vite": "^8.4"
