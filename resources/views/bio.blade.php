@@ -14,7 +14,7 @@
 
         <div class="text-center mt-8">
             <h1 class="font-heading text-3xl md:text-4xl font-bold text-neutral-300">Sergio Peris</h1>
-            <p class="text-neutral-400 text-base md:text-lg leading-relaxed mt-1">@sertxudev</p>
+            <p class="text-neutral-300 text-base md:text-lg leading-relaxed mt-1">@sertxudev</p>
             <span class="bg-coral inline-block h-0.5 rounded-full w-12 mt-4"></span>
         </div>
 

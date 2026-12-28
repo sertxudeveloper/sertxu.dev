@@ -60,7 +60,7 @@
 }
 
 .post-content p {
-    @apply text-neutral-400 mb-6;
+    @apply text-neutral-300 mb-6;
 }
 
 .post-content p a {
@@ -72,7 +72,7 @@
 }
 
 .post-content ul, .post-content ol {
-    @apply text-neutral-400 leading-tight mb-6 pl-6;
+    @apply text-neutral-300 leading-tight mb-6 pl-6;
 }
 
 .post-content ul {

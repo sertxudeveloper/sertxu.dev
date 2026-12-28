@@ -65,7 +65,7 @@ $scrollIntoViewJsSnippet = ($scrollTo !== false)
                         {{-- "Three Dots" Separator --}}
                         @if (is_string($element))
                             <span aria-disabled="true">
-                                <span class="inline-flex items-center px-3 py-2 text-sm font-medium font-mono text-neutral-400 bg-neutral-900 border border-neutral-800 cursor-default leading-5 rounded-lg">{{ $element }}</span>
+                                <span class="inline-flex items-center px-3 py-2 text-sm font-medium font-mono text-neutral-300 bg-neutral-900 border border-neutral-800 cursor-default leading-5 rounded-lg">{{ $element }}</span>
                             </span>
                         @endif
 

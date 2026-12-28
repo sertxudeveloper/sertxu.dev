@@ -34,20 +34,20 @@
             <div>
                 <div class="flex items-center gap-3 mb-6">
                     @if($post->is_published)
-                        <time datetime="{{ $post->published_at }}" class="text-neutral-400 text-sm font-mono">{{ $post->published_at->format('d M Y') }}</time>
+                        <time datetime="{{ $post->published_at }}" class="text-neutral-300 text-sm font-mono">{{ $post->published_at->format('d M Y') }}</time>
                     @else
                         <span class="text-sm text-neutral-300">Unpublished</span>
                     @endif
 
                     <span class="text-neutral-500 text-sm font-mono">·</span>
-                    <span class="text-neutral-400 text-sm font-mono">{{ $post->minutes_to_read }} min read</span>
+                    <span class="text-neutral-300 text-sm font-mono">{{ $post->minutes_to_read }} min read</span>
                 </div>
 
                 <h1 class="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-neutral-200 leading-tight">
                     {{ $post->title }}
                 </h1>
 
-                <p class="text-neutral-400 text-lg mt-4 leading-relaxed whitespace-pre-wrap">{{ $post->excerpt }}</p>
+                <p class="text-neutral-300 text-lg mt-4 leading-relaxed whitespace-pre-wrap">{{ $post->excerpt }}</p>
 
                 <div class="mt-6">
                     <!-- Tags -->
@@ -83,7 +83,7 @@
                             <div>
                                 <article class="bg-neutral-900 rounded-xl border border-neutral-800 p-6 h-full cursor-pointer relative transition-all duration-300 hover:-translate-y-1.5">
                                     <a href="{{ route('posts.show', $post->slug) }}" class="absolute inset-0 z-10"></a>
-                                    <div class="flex items-center gap-2.5 text-neutral-400 text-xs font-mono mb-4">
+                                    <div class="flex items-center gap-2.5 text-neutral-300 text-xs font-mono mb-4">
                                         <span class="w-2 h-2 rounded-full bg-coral"></span>
                                         <time datetime="{{ $post->published_at->toDateString() }}">
                                             {{ $post->published_at->format('M d, Y') }}
@@ -92,7 +92,7 @@
                                     <h3 class="font-heading text-lg font-bold text-neutral-300 mb-2">
                                         {{ $post->title }}
                                     </h3>
-                                    <p class="text-neutral-400 text-sm leading-relaxed mb-4">
+                                    <p class="text-neutral-300 text-sm leading-relaxed mb-4">
                                         {{ $post->excerpt }}
                                     </p>
                                     <div class="flex flex-wrap gap-1.5 z-10 relative">

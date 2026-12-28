@@ -4,7 +4,7 @@
         <div class="text-center">
             <h2 class="font-heading text-3xl md:text-4xl font-bold text-neutral-300">Blog</h2>
             <span class="bg-coral inline-block h-0.5 rounded-full w-12 mt-4"></span>
-            <p class="text-neutral-400 text-base mt-3">
+            <p class="text-neutral-300 text-base mt-3">
                 Thoughts on development, infrastructure, and the tools I use.
             </p>
         </div>
@@ -14,7 +14,7 @@
                 <div>
                     <article class="bg-neutral-900 rounded-xl border border-neutral-800 p-6 h-full cursor-pointer relative transition-all duration-300 hover:-translate-y-1.5">
                         <a href="{{ route('posts.show', $post->slug) }}" class="absolute inset-0 z-10"></a>
-                        <div class="flex items-center gap-2.5 text-neutral-400 text-xs font-mono mb-4">
+                        <div class="flex items-center gap-2.5 text-neutral-300 text-xs font-mono mb-4">
                             <span class="w-2 h-2 rounded-full bg-coral"></span>
                             <time datetime="{{ $post->published_at->toDateString() }}">
                                 {{ $post->published_at->format('M d, Y') }}
@@ -23,7 +23,7 @@
                         <h3 class="font-heading text-lg font-bold text-neutral-300 mb-2">
                             {{ $post->title }}
                         </h3>
-                        <p class="text-neutral-400 text-sm leading-relaxed mb-4">
+                        <p class="text-neutral-300 text-sm leading-relaxed mb-4">
                             {{ $post->excerpt }}
                         </p>
                         <div class="flex flex-wrap gap-1.5 z-10 relative">

@@ -34,7 +34,7 @@
             <div>
                 <div class="flex items-center gap-3 mb-6">
                     @if($project->is_published)
-                        <time datetime="{{ $project->created_at }}" class="text-neutral-400 text-sm font-mono">{{ $project->created_at->format('d M Y') }}</time>
+                        <time datetime="{{ $project->created_at }}" class="text-neutral-300 text-sm font-mono">{{ $project->created_at->format('d M Y') }}</time>
                     @else
                         <span class="text-sm text-neutral-300">Unpublished</span>
                     @endif
@@ -56,7 +56,7 @@
                     {{ $project->title }}
                 </h1>
 
-                <p class="text-neutral-400 text-lg mt-4 leading-relaxed whitespace-pre-wrap">{{ $project->excerpt }}</p>
+                <p class="text-neutral-300 text-lg mt-4 leading-relaxed whitespace-pre-wrap">{{ $project->excerpt }}</p>
 
                 <div class="flex flex-wrap gap-4 mt-12">
                     @if($project->website)

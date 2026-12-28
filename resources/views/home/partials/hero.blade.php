@@ -6,7 +6,7 @@
         <div class="max-w-2xl">
             <!-- Terminal -->
             <div class="font-mono text-sm md:text-base">
-                <div class="text-neutral-400 flex items-center gap-1.5 mb-2">
+                <div class="text-neutral-300 flex items-center gap-1.5 mb-2">
                     <span class="text-green-400 font-medium">sertxu@eu-south-2</span>
                     <span class="text-neutral-600">:~$&nbsp;</span>
                     <span id="cmd1"></span>

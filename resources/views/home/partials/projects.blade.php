@@ -4,7 +4,7 @@
         <div class="text-center">
             <h2 class="font-heading text-3xl md:text-4xl font-bold text-neutral-300">Projects</h2>
             <span class="bg-coral inline-block h-0.5 rounded-full w-12 mt-4"></span>
-            <p class="text-neutral-400 text-base mt-3">
+            <p class="text-neutral-300 text-base mt-3">
                 Selected projects I've built and contributed to.
             </p>
         </div>
@@ -26,7 +26,7 @@
                                 {{ $project->title }}
                             </h3>
 
-                            <p class="text-neutral-400 text-sm leading-relaxed mb-4">
+                            <p class="text-neutral-300 text-sm leading-relaxed mb-4">
                                 {{ $project->excerpt }}
                             </p>
 

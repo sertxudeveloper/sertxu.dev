@@ -8,7 +8,7 @@
         <div class="text-center">
             <h2 class="text-8xl font-heading font-bold text-neutral-200">418</h2>
             <span class="bg-coral inline-block h-0.5 rounded-full w-16 mt-4 mb-6"></span>
-            <p class="text-xl md:text-2xl text-neutral-400">Hey, I'm a teapot!</p>
+            <p class="text-xl md:text-2xl text-neutral-300">Hey, I'm a teapot!</p>
 
             <div class="mt-10 max-w-3xl mx-auto">
                 <div class="relative aspect-video">

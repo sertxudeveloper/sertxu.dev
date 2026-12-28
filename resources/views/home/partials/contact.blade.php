@@ -17,7 +17,7 @@
                     <span class="inline-block size-3 rounded-full bg-green-500"></span>
                 </div>
                 <div class="p-6 text-sm font-mono">
-                    <div class="pb-4 text-neutral-400">
+                    <div class="pb-4 text-neutral-300">
                         <span class="text-green-400">sertxu@eu-south-2</span>
                         <span class="text-neutral-600">:~$</span>
                         <span>contact</span>
@@ -92,7 +92,7 @@
                     <span class="inline-block size-3 rounded-full bg-green-500"></span>
                 </div>
                 <div class="p-6 text-sm font-mono">
-                    <div class="pb-4 text-neutral-400">
+                    <div class="pb-4 text-neutral-300">
                         <span class="text-green-400">sertxu@eu-south-2</span>
                         <span class="text-neutral-600">:~$</span>
                         <span>whoami --connections</span>
