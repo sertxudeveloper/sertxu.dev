@@ -35,7 +35,20 @@ return [
      *
      * More info: https://spatie.be/docs/laravel-markdown/v1/using-the-blade-component/passing-options-to-commonmark
      */
-    'commonmark_options' => [],
+    'commonmark_options' => [
+        'table' => [
+            'wrap' => [
+                'enabled' => false,
+                'tag' => 'div',
+                'attributes' => [],
+            ],
+            'alignment_attributes' => [
+                'left'   => ['align' => 'left'],
+                'center' => ['align' => 'center'],
+                'right'  => ['align' => 'right'],
+            ],
+        ],
+    ],
 
     /*
      * Rendering markdown to HTML can be resource intensive. By default
@@ -72,7 +85,7 @@ return [
      * More info: https://commonmark.thephpleague.com/2.4/extensions/overview/
      */
     'extensions' => [
-        new League\CommonMark\Extension\Table\TableExtension(),
+        League\CommonMark\Extension\Table\TableExtension::class,
     ],
 
     /*
