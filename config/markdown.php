@@ -43,9 +43,9 @@ return [
                 'attributes' => [],
             ],
             'alignment_attributes' => [
-                'left'   => ['align' => 'left'],
+                'left' => ['align' => 'left'],
                 'center' => ['align' => 'center'],
-                'right'  => ['align' => 'right'],
+                'right' => ['align' => 'right'],
             ],
         ],
     ],
