@@ -6512,16 +6512,16 @@
         },
         {
             "name": "spatie/browsershot",
-            "version": "5.5.5",
+            "version": "5.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/browsershot.git",
-                "reference": "9d441d56da6a0953b6a2bad219af9f2d6eabfbec"
+                "reference": "41f338c4c62de601007ac47cd0d2274e139fee7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/browsershot/zipball/9d441d56da6a0953b6a2bad219af9f2d6eabfbec",
-                "reference": "9d441d56da6a0953b6a2bad219af9f2d6eabfbec",
+                "url": "https://api.github.com/repos/spatie/browsershot/zipball/41f338c4c62de601007ac47cd0d2274e139fee7f",
+                "reference": "41f338c4c62de601007ac47cd0d2274e139fee7f",
                 "shasum": ""
             },
             "require": {
@@ -6568,7 +6568,7 @@
                 "webpage"
             ],
             "support": {
-                "source": "https://github.com/spatie/browsershot/tree/5.5.5"
+                "source": "https://github.com/spatie/browsershot/tree/5.6.0"
             },
             "funding": [
                 {
@@ -6576,7 +6576,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-15T11:11:42+00:00"
+            "time": "2026-12-26T11:19:22+00:00"
         },
         {
             "name": "spatie/commonmark-shiki-highlighter",
@@ -9956,16 +9956,16 @@
         },
         {
             "name": "symfony/process",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "c21d3df8c98c303cfe0dc215979fd79a5ebda99d"
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/c21d3df8c98c303cfe0dc215979fd79a5ebda99d",
-                "reference": "c21d3df8c98c303cfe0dc215979fd79a5ebda99d",
+                "url": "https://api.github.com/repos/symfony/process/zipball/3c4db0b39b5a401d2093e164e33983e550791201",
+                "reference": "3c4db0b39b5a401d2093e164e33983e550791201",
                 "shasum": ""
             },
             "require": {
@@ -10004,7 +10004,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v8.2.2"
+                "source": "https://github.com/symfony/process/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -10024,7 +10024,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T16:58:10+00:00"
+            "time": "2026-12-29T16:15:09+00:00"
         },
         {
             "name": "symfony/psr-http-message-bridge",
